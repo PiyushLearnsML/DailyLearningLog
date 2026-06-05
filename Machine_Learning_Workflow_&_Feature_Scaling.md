@@ -387,4 +387,4 @@ X_test = scaler.transform(X_test)
 
 ### Next Topic
 
-**Linear Regression — Theory, Mathematics, and Implementation**
+**Data Preprocessing with Python**
